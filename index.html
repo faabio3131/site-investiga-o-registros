@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detetive Particular & Investigações de Alta Precisão</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#D4AF37',
+                            dark: '#0D0E12',
+                            card: '#16181E',
+                            border: '#2A2D37'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-dark text-gray-200 font-sans antialiased selection:bg-brand-gold selection:text-black">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-brand-dark/90 backdrop-blur-md border-b border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3">
+                <i class="fa-solid me-shield-halved text-brand-gold text-3xl"></i>
+                <div class="flex flex-col">
+                    <span class="font-extrabold text-xl tracking-wider text-white">VERITAS <span class="text-brand-gold">&</span> SHIELD</span>
+                    <span class="text-[10px] uppercase tracking-widest text-gray-400">Inteligência & Investigação</span>
+                </div>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+                <a href="#sobre" class="hover:text-brand-gold transition-colors">Sobre Nós</a>
+                <a href="#servicos" class="hover:text-brand-gold transition-colors">Serviços Especializados</a>
+                <a href="#diferenciais" class="hover:text-brand-gold transition-colors">Diferenciais</a>
+                <a href="#contato" class="hover:text-brand-gold transition-colors">Contato</a>
+            </nav>
+
+            <a href="https://wa.me/5511966040342?text=Olá,%20gostaria%20de%20solicitar%20uma%20investigação%20com%20total%20sigilo." 
+               target="_blank" 
+               class="bg-brand-gold hover:bg-yellow-500 text-black font-bold px-5 py-2.5 rounded-lg text-sm transition-all shadow-lg shadow-brand-gold/20 flex items-center gap-2">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>Atendimento Sigiloso</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 md:pt-40 md:pb-28 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#D4AF37_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 text-center md:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-brand-gold/30 bg-brand-gold/10 text-brand-gold text-xs font-semibold uppercase tracking-wider">
+                        <i class="fa-solid fa-user-secret"></i> Sigilo Absoluto Garantido em Contrato
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight">
+                        Descubra a Verdade com <span class="text-brand-gold">Provas Inquestionáveis</span>
+                    </h1>
+                    <p class="text-gray-400 text-lg leading-relaxed">
+                        Agência de investigação particular especializada em casos conjugais, espionagem corporativa e apoio estratégico para escritórios advocatícios.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4 justify-center md:justify-start">
+                        <a href="https://wa.me/5511966040342?text=Olá,%20preciso%20de%20uma%20investigação%20e%20gostaria%20de%20falar%20com%20um%20detetive." 
+                           target="_blank" 
+                           class="bg-brand-gold hover:bg-yellow-500 text-black font-bold px-8 py-4 rounded-xl text-base transition-all shadow-xl shadow-brand-gold/20 text-center flex items-center justify-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            Falar com Detetive Agora
+                        </a>
+                        <a href="#servicos" class="border border-brand-border hover:border-brand-gold/50 text-gray-300 hover:text-white px-8 py-4 rounded-xl text-base transition-all text-center">
+                            Ver Nossos Serviços
+                        </a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-brand-gold to-yellow-600 rounded-2xl blur opacity-20"></div>
+                    <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80" 
+                         alt="Detetive Particular em Investigação" 
+                         class="relative rounded-2xl w-full border border-brand-border object-cover shadow-2xl h-[450px]">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços com Imagens e Textos Persuasivos -->
+    <section id="servicos" class="py-20 bg-black/40 border-y border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Soluções de Investigação de Alta Precisão</h2>
+                <p class="text-gray-400">Coletamos evidências sólidas, fotos, vídeos e relatórios detalhados com total suporte jurídico e discrição imaculada.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Investigação Conjugal -->
+                <div class="bg-brand-card border border-brand-border rounded-2xl overflow-hidden hover:border-brand-gold/50 transition-all group">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=80" 
+                             alt="Investigação Conjugal" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-card via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div class="text-brand-gold text-2xl"><i class="fa-solid fa-heart-crack"></i></div>
+                        <h3 class="text-xl font-bold text-white">Investigação Conjugal</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Acabe com a dúvida e recupere a sua paz mental. Confirmamos ou descartamos desconfianças de infidelidade com fotos, rastreamento, vídeos em HD e relatórios detalhados com 100% de sigilo.
+                        </p>
+                        <a href="https://wa.me/5511966040342?text=Olá,%20gostaria%20de%20informações%20sobre%20investigação%20conjugal." 
+                           target="_blank" 
+                           class="inline-flex items-center gap-2 text-brand-gold font-semibold text-sm hover:underline pt-2">
+                            Consultar Caso Conjugal <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Investigação Empresarial -->
+                <div class="bg-brand-card border border-brand-border rounded-2xl overflow-hidden hover:border-brand-gold/50 transition-all group">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" 
+                             alt="Investigação Empresarial" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-card via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div class="text-brand-gold text-2xl"><i class="fa-solid fa-building-shield"></i></div>
+                        <h3 class="text-xl font-bold text-white">Investigação Empresarial</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Proteja os ativos e a reputação do seu negócio. Identificamos desvios financeiros, fraudes corporativas, espionagem industrial, vazamento de dados e condutas inadequadas de sócios ou colaboradores.
+                        </p>
+                        <a href="https://wa.me/5511966040342?text=Olá,%20preciso%20de%20uma%20investigação%20empresarial%20para%20minha%20empresa." 
+                           target="_blank" 
+                           class="inline-flex items-center gap-2 text-brand-gold font-semibold text-sm hover:underline pt-2">
+                            Proteger Minha Empresa <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Apoio Advocatício -->
+                <div class="bg-brand-card border border-brand-border rounded-2xl overflow-hidden hover:border-brand-gold/50 transition-all group">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=800&q=80" 
+                             alt="Apoio Advocatício" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-card via-transparent to-transparent"></div>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div class="text-brand-gold text-2xl"><i class="fa-solid fa-scale-balanced"></i></div>
+                        <h3 class="text-xl font-bold text-white">Apoio Advocatício & Processual</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            Provas robustas para garantir vitórias judiciais. Coletamos evidências periciais e documentais admissíveis na Justiça para processos cíveis, de família, trabalhistas e criminais.
+                        </p>
+                        <a href="https://wa.me/5511966040342?text=Olá,%20sou%20advogado/cliente%20e%20preciso%20de%20provas%20para%20um%20processo." 
+                           target="_blank" 
+                           class="inline-flex items-center gap-2 text-brand-gold font-semibold text-sm hover:underline pt-2">
+                            Solicitar Apoio Jurídico <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato & Localização -->
+    <section id="contato" class="py-20 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-brand-card border border-brand-border rounded-3xl p-8 md:p-12 shadow-2xl">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <h2 class="text-3xl font-extrabold text-white">Atendimento Imediato & 100% Discreto</h2>
+                        <p class="text-gray-400">Entre em contato diretamente conosco. Garantimos anonimato total no seu atendimento.</p>
+                        
+                        <div class="space-y-4 pt-4">
+                            <div class="flex items-start gap-4">
+                                <div class="bg-brand-gold/10 p-3 rounded-xl border border-brand-gold/30 text-brand-gold">
+                                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-white font-semibold">WhatsApp Comercial</h4>
+                                    <p class="text-gray-400 text-sm">(11) 96604-0342</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="bg-brand-gold/10 p-3 rounded-xl border border-brand-gold/30 text-brand-gold">
+                                    <i class="fa-solid fa-envelope text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-white font-semibold">E-mail Direto</h4>
+                                    <p class="text-gray-400 text-sm">superdetetivex@gmail.com</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="bg-brand-gold/10 p-3 rounded-xl border border-brand-gold/30 text-brand-gold">
+                                    <i class="fa-solid fa-location-dot text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-white font-semibold">Escritório Central</h4>
+                                    <p class="text-gray-400 text-sm">Av. das Nações Unidas, 2765 - Sala 8 - São Paulo/SP</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-brand-dark p-8 rounded-2xl border border-brand-border text-center space-y-6">
+                        <i class="fa-solid fa-user-shield text-5xl text-brand-gold"></i>
+                        <h3 class="text-2xl font-bold text-white">Precisa de Ajuda Agora?</h3>
+                        <p class="text-gray-400 text-sm">Clique no botão abaixo para conversar diretamente com nosso detetive principal pelo WhatsApp sem compromisso.</p>
+                        <a href="https://wa.me/5511966040342?text=Olá,%20preciso%20de%20um%20atendimento%20discreto." 
+                           target="_blank" 
+                           class="block w-full bg-brand-gold hover:bg-yellow-500 text-black font-extrabold py-4 rounded-xl text-center shadow-lg transition-all">
+                            INICIAR CONVERSA NO WHATSAPP
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 bg-black border-t border-brand-border text-center text-gray-500 text-sm">
+        <p>&copy; 2026 Veritas & Shield - Todos os direitos reservados. Av. das Nações Unidas, 2765 - Sala 8 - SP.</p>
+    </footer>
+
+</body>
+</html>
